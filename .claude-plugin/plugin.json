@@ -1,0 +1,8 @@
+{
+  "name": "hybrid-cua-bench",
+  "version": "2.0.0",
+  "description": "First-principles benchmark engineering methodology kit for Hybrid CUA (GUI + CLI, multi-software industrial/3D/simulation toolchains on Harbor 0.28+ schema 1.4): six lifecycle skills plus bidirectional evolution (project/task adaptation via .hybrid-cua/ and first-principles distillation from verified tasks to upgrade core).",
+  "author": {
+    "name": "Hybrid CUA Bench"
+  }
+}

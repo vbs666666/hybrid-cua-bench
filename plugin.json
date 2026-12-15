@@ -1,0 +1,17 @@
+{
+  "name": "hybrid-cua-bench",
+  "displayName": "Hybrid CUA Benchmark Authoring Kit",
+  "version": "2.0.0",
+  "description": "First-principles benchmark engineering methodology kit for Hybrid CUA (GUI + CLI, multi-software industrial/3D/simulation toolchains on Harbor 0.28+ schema 1.4): six lifecycle skills plus bidirectional evolution (project/task adaptation via .hybrid-cua/ and first-principles distillation from verified tasks to upgrade core).",
+  "author": "Hybrid CUA Bench",
+  "suggestedPrompts": [
+    "Adapt hybrid-cua-bench to this repository by generating or updating .hybrid-cua/profile.toml and overrides",
+    "Distill concise first-principles methodology from a verified successful task to upgrade hybrid-cua-bench",
+    "Screen a candidate upstream project and synthesize a vertically deep Hybrid CUA task with organic Tier-1 bugs",
+    "Design or audit instruction.md without domain/bug leakage and run lint_instruction.py --strict",
+    "Design or audit layered task Dockerfiles, offline/no-network isolation, and 7-layer anti-cheat boundaries",
+    "Design credible multi-stage verifiers with mutant calibration and run verify_task.sh delivery gates",
+    "Analyze Harbor trial trajectories in jobs/ for validity issues and propose vertical difficulty upgrades",
+    "Build a compliant deterministic oracle (solution/solve.sh) and refresh an isolated verification sandbox"
+  ]
+}
